@@ -25,6 +25,8 @@ projeto-copa-feminina-2027/
 │   ├── css/
 │   │   └── style.css
 │   ├── img/
+│   │   ├── bandeiras/        (29 bandeiras em SVG)
+│   │   ├── estadios/         (fotos das sedes, uma por cidade)
 │   │   ├── arena-pernambuco.jpg
 │   │   └── arena-pernambuco-pequena.jpg
 │   └── js/
@@ -43,6 +45,14 @@ projeto-copa-feminina-2027/
 - **JavaScript (diferenciais):** contagem regressiva até a abertura, filtro de seleções por confederação com busca (ignora acentos) e validação dos palpites.
 - **Identidade visual própria:** verde, amarelo e azul-noite, com as fontes Sora e Inter. Para voltar ao wireframe em preto e branco, basta trocar as variáveis do `:root` em `assets/css/style.css`.
 
+## Fotos dos estádios
+
+Cada cartão de `sedes.html` procura a foto em `assets/img/estadios/` com o nome da cidade. Se o arquivo não existe, o cartão mostra a sigla do estado. Para adicionar uma foto, salve-a com um destes nomes (JPG, cerca de 700 px de largura):
+
+`rio-de-janeiro.jpg`, `sao-paulo.jpg`, `brasilia.jpg`, `porto-alegre.jpg`, `recife.jpg`, `salvador.jpg`, `belo-horizonte.jpg`, `fortaleza.jpg`
+
+Use fotos com licença livre (por exemplo, do Wikimedia Commons) e anote o autor e a licença na seção de fontes abaixo.
+
 ## Como abrir
 
 Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code.
@@ -52,6 +62,7 @@ Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code.
 - Dados do torneio (datas, sedes, jogos do Brasil e seleções classificadas): [FIFA](https://www.fifa.com), [CBF](https://www.cbf.com.br) e imprensa esportiva. A lista de seleções estava em 29 de 32 vagas em 9 de dezembro de 2026; as 3 últimas saem da repescagem de fevereiro e março de 2027.
 - Estrutura e roteiro: [tutorial-site-copa-feminina](https://github.com/lidymonteiro/tutorial-site-copa-feminina), de lidymonteiro, usado como roteiro da atividade.
 - Fontes tipográficas: [Google Fonts](https://fonts.google.com) (Inter e Sora).
+- Bandeiras: pacote [flag-icons](https://github.com/lipis/flag-icons), licença MIT.
 - Foto da Arena de Pernambuco: arquivo fornecido pelo estudante, otimizado para a web. **Preencher aqui o autor e a origem da foto.**
 
 Projeto educacional, sem ligação com a FIFA ou a CBF.
