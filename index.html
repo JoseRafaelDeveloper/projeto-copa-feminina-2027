@@ -1,57 +1,128 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Copa do Mundo Feminina - 2027</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site informativo e não oficial da Copa do Mundo Feminina 2027: datas, seleções, sedes e jogos do Brasil.">
+  <title>Copa Feminina 2027 — Brasil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <p>Copa Feminina 2027</p>
-
-    <header>
-    <nav aria-label="Principal">
+  <!-- Cabeçalho -->
+  <header>
+    <div>
+      <a href="index.html">Copa Feminina 2027</a>
+      <nav aria-label="Principal">
         <ul>
-            <li><a href="index.html" aria-current="page">Início</a></li>
-            <li><a href="seleçoes.html" aria-current="page">Seleções</a></li>
-            <li><a href="sedes.html" aria-current="page">Sedes</a></li>
-            <li><a href="jogos.html" aria-current="page">Jogos</a></li>
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="selecoes.html">Seleções</a></li>
+          <li><a href="sedes.html">Sedes</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
         </ul>
-    </nav>
-    </header>
+      </nav>
+    </div>
+  </header>
 
-    <p>BRASIL • PRIMEIRA EDIÇÃO NA AMÉRICA DO SUL</p>
+  <!-- Conteúdo principal -->
+  <main id="conteudo">
 
-    <img src="img/Arena.jpg" alt="Estadio Arena de Pernambuco" width="464" height="347">
-    <figcaption>A taça disputada por 32 seleções</figcaption>
+    <!-- Destaque -->
+    <section id="hero" aria-labelledby="hero-titulo">
+      <div>
+        <p>Brasil · primeira edição na América do Sul</p>
+        <h1 id="hero-titulo">Copa do Mundo Feminina 2027</h1>
+        <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
+        <div>
+          <a href="jogos.html" class="btn-primary">Ver jogos do Brasil</a>
+          <a href="sedes.html" class="btn-outline">Conhecer as sedes</a>
+        </div>
+      </div>
+      <figure>
+        <img
+          src="assets/img/arena-pernambuco.jpg"
+          srcset="assets/img/arena-pernambuco-pequena.jpg 700w, assets/img/arena-pernambuco.jpg 1400w"
+          sizes="(max-width: 900px) 100vw, 560px"
+          alt="Vista aérea da Arena de Pernambuco, em Recife, com o gramado e as arquibancadas vermelhas cercados de mata"
+          width="1400" height="1048">
+        <figcaption>Arena de Pernambuco, em Recife, uma das 8 sedes da Copa.</figcaption>
+      </figure>
+    </section>
 
-    <h1>Copa do Mundo Feminina 2027</h1>
+    <!-- Contagem regressiva -->
+    <section id="contagem" aria-labelledby="contagem-titulo">
+      <h2 id="contagem-titulo">Faltam para a abertura no Maracanã</h2>
+      <div role="timer" aria-live="off">
+        <div>
+          <span id="cd-days">000</span>
+          <span>dias</span>
+        </div>
+        <div>
+          <span id="cd-hours">00</span>
+          <span>horas</span>
+        </div>
+        <div>
+          <span id="cd-minutes">00</span>
+          <span>minutos</span>
+        </div>
+        <div>
+          <span id="cd-seconds">00</span>
+          <span>segundos</span>
+        </div>
+      </div>
+      <p>Abertura em 24 de junho de 2027, no Rio de Janeiro.</p>
+    </section>
 
-    <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
+    <!-- Ingressos -->
+    <section id="ingressos" aria-labelledby="ingressos-titulo">
+      <div>
+        <h2 id="ingressos-titulo">Ingressos</h2>
+        <p>A venda começou em 1º de dezembro de 2026, com entradas a partir de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
+      </div>
+      <a href="https://www.fifa.com/tickets" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        Comprar no site da FIFA <span aria-hidden="true">↗</span>
+        <span class="sr-only">(abre em nova aba)</span>
+      </a>
+    </section>
 
-    <button type="button">Ver jogos do Brasil</button>
+    <!-- Explore a Copa -->
+    <section id="explore" aria-labelledby="explore-titulo">
+      <h2 id="explore-titulo">Explore a Copa</h2>
+      <div>
+        <article>
+          <h3>32 seleções</h3>
+          <p>Quem já garantiu vaga, por confederação.</p>
+          <a href="selecoes.html">Ver seleções</a>
+        </article>
+        <article>
+          <h3>8 cidades-sede</h3>
+          <p>Os estádios que recebem os jogos.</p>
+          <a href="sedes.html">Ver sedes</a>
+        </article>
+        <article>
+          <h3>Jogos do Brasil</h3>
+          <p>Datas, estádios e o seu palpite.</p>
+          <a href="jogos.html">Ver jogos</a>
+        </article>
+      </div>
+    </section>
 
-    <button type="button">Conhecer as sedes</button>
+  </main>
 
-    <h4>Faltam para a abertura no Maracanã</h4>
-
-    <h3>[000] [00] [00]</h3>
-    <h5>Dias | Horas | Minutos</h5>
-
-    <h4>Ingressos</h4>
-    <p>A venda abre em 1o de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir
-        de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
-
-    <button type="button">Comprar no site da FIFA (abre em nova aba)</button>
-    
-    <h3>Explore a Copa</h3>
-
-    <h4>32 seleções | 8 cidades-sede | Jogos do Brasil</h4>
-    <p>Quem já garantiu vaga, por confederação. | Os estádios que recebem os jogos. | Datas, estádios e o seu palpite.</p>
-    <h5>Ver seleções | Ver sedes | Ver jogos</h5>
+  <!-- Rodapé -->
+  <footer>
+    <p>
+      Projeto educacional e não oficial, sem ligação com a FIFA ou a CBF.
+      Fontes dos dados:
+      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>,
+      <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
+    </p>
+  </footer>
 
 </body>
 </html>
