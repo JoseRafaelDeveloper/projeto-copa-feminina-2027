@@ -4,7 +4,7 @@ Site informativo e **não oficial** sobre a Copa do Mundo Feminina 2027, que aco
 
 ## Identificação
 
-- **Estudante:** José Rafael (GitHub: [JoseRafaelDeveloper](https://github.com/JoseRafaelDeveloper))
+- **Estudante:** _(escreva aqui o seu nome completo)_ · GitHub: [JoseRafaelDeveloper](https://github.com/JoseRafaelDeveloper)
 - **Instituição / UC:** Senac · Desenvolvimento Web
 - **Referência:** [lidymonteiro/tutorial-site-copa-feminina](https://github.com/lidymonteiro/tutorial-site-copa-feminina)
 
@@ -50,7 +50,7 @@ Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code.
 ## Fontes utilizadas
 
 - Dados do torneio (datas, sedes, jogos do Brasil e seleções classificadas): [FIFA](https://www.fifa.com), [CBF](https://www.cbf.com.br) e imprensa esportiva. A lista de seleções estava em 29 de 32 vagas em 9 de dezembro de 2026; as 3 últimas saem da repescagem de fevereiro e março de 2027.
-- Estrutura e roteiro: [tutorial-site-copa-feminina](https://github.com/lidymonteiro/tutorial-site-copa-feminina), da professora Lidy Monteiro.
+- Estrutura e roteiro: [tutorial-site-copa-feminina](https://github.com/lidymonteiro/tutorial-site-copa-feminina), de lidymonteiro, usado como roteiro da atividade.
 - Fontes tipográficas: [Google Fonts](https://fonts.google.com) (Inter e Sora).
 - Foto da Arena de Pernambuco: arquivo fornecido pelo estudante, otimizado para a web. **Preencher aqui o autor e a origem da foto.**
 
