@@ -809,9 +809,32 @@ footer a:hover {
     font-size: 32px;
   }
 
+  #contagem {
+    padding: 24px 12px;
+  }
+
+  #contagem > div {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
   #contagem > div > div {
-    min-width: 72px;
-    padding: 12px 14px;
+    min-width: 0;
+    flex: 1 1 0;
+    padding: 12px 6px;
+  }
+
+  #contagem span {
+    font-size: 24px;
+  }
+
+  #lista-selecoes > div {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  #lista-selecoes article {
+    padding: 14px;
   }
 
   header > div {
