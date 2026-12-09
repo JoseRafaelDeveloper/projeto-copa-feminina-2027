@@ -94,3 +94,176 @@ select:focus-visible {
   outline-offset: 2px;
   box-shadow: 0 0 0 5px var(--cor-tinta);
 }
+
+/* ---------- Header ---------- */
+header {
+  background: var(--cor-primaria);
+  border-bottom: 4px solid var(--cor-destaque);
+}
+
+header > div {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 12px var(--espaco);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header > div > a {
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: 20px;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 12px 14px;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: var(--raio-botao);
+  transition: background var(--transicao), color var(--transicao);
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  color: var(--cor-destaque);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+/* ---------- Main ---------- */
+main {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 0 var(--espaco);
+}
+
+/* ---------- Botões ---------- */
+.btn-primary,
+.btn-outline,
+.btn-filtro {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: var(--raio-botao);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--transicao), color var(--transicao),
+    transform var(--transicao), box-shadow var(--transicao);
+}
+
+.btn-primary {
+  background: var(--cor-primaria);
+  color: #ffffff;
+  border: 2px solid var(--cor-primaria);
+}
+
+.btn-primary:hover {
+  background: var(--cor-primaria-escura);
+  border-color: var(--cor-primaria-escura);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(10, 107, 61, 0.3);
+}
+
+.btn-outline {
+  border: 2px solid var(--cor-primaria);
+  color: var(--cor-primaria);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--cor-primaria);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* ---------- Destaque (#hero) ---------- */
+#hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: center;
+  padding: 56px 0;
+}
+
+#hero > div:first-child {
+  flex: 1 1 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#hero > div:first-child > p:first-child {
+  align-self: flex-start;
+  padding: 4px 12px;
+  background: var(--cor-destaque);
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+#hero h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 48px;
+  line-height: 1.1;
+  color: var(--cor-primaria-escura);
+}
+
+#hero > div:first-child > p {
+  font-size: 18px;
+  color: var(--cor-texto-suave);
+}
+
+#hero > div:first-child > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+#hero figure {
+  flex: 1 1 380px;
+  overflow: hidden;
+  border-radius: var(--raio);
+  background: var(--cor-fundo-suave);
+  border: 1px solid var(--cor-borda);
+}
+
+#hero figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+#hero figure:hover img {
+  transform: scale(1.04);
+}
+
+figcaption {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--cor-texto-suave);
+}
