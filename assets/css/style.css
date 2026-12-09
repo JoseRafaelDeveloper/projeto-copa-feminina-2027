@@ -267,3 +267,197 @@ figcaption {
   font-size: 14px;
   color: var(--cor-texto-suave);
 }
+
+/* ---------- Contagem regressiva (#contagem) ---------- */
+#contagem {
+  background: var(--cor-fundo-suave);
+  border-radius: var(--raio);
+  padding: 32px var(--espaco);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+#contagem h2 {
+  font-family: var(--fonte-titulo);
+  font-size: 24px;
+}
+
+#contagem > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+#contagem > div > div {
+  background: #ffffff;
+  border: 1px solid var(--cor-borda);
+  border-top: 4px solid var(--cor-primaria);
+  border-radius: 10px;
+  padding: 16px 20px;
+  min-width: 88px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+#contagem span {
+  font-family: var(--fonte-titulo);
+  font-size: 28px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+#contagem > div > div > span:last-child {
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--cor-texto-suave);
+}
+
+/* ---------- Ingressos (#ingressos) ---------- */
+#ingressos {
+  margin-top: 32px;
+  border: 2px solid var(--cor-primaria);
+  border-radius: var(--raio);
+  padding: 28px var(--espaco);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#ingressos > div {
+  flex: 1 1 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#ingressos h2 {
+  font-family: var(--fonte-titulo);
+  font-size: 26px;
+}
+
+#ingressos p {
+  font-size: 16px;
+  color: var(--cor-texto-suave);
+}
+
+/* ---------- Explore a Copa (#explore) ---------- */
+#explore {
+  padding: 56px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#explore > h2 {
+  font-family: var(--fonte-titulo);
+  font-size: 28px;
+}
+
+#explore > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--espaco);
+}
+
+#explore article {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: var(--espaco);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform var(--transicao), box-shadow var(--transicao),
+    border-color var(--transicao);
+}
+
+#explore article:hover,
+#explore article:focus-within {
+  transform: translateY(-4px);
+  border-color: var(--cor-primaria);
+  box-shadow: 0 10px 24px rgba(13, 27, 42, 0.12);
+}
+
+#explore h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 20px;
+}
+
+#explore article p {
+  color: var(--cor-texto-suave);
+}
+
+#explore article a {
+  margin-top: auto;
+  color: var(--cor-primaria);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 0;
+}
+
+#explore article a::after {
+  content: " →";
+  transition: margin-left var(--transicao);
+}
+
+#explore article a:hover::after {
+  margin-left: 4px;
+}
+
+/* ---------- Rodapé ---------- */
+footer {
+  background: var(--cor-tinta);
+  margin-top: 64px;
+}
+
+footer p {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: var(--espaco);
+  font-size: 14px;
+  color: #d5dde5;
+}
+
+footer a {
+  color: var(--cor-destaque);
+}
+
+footer a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 640px) {
+  #hero {
+    padding: 32px 0;
+  }
+
+  #hero h1 {
+    font-size: 32px;
+  }
+
+  #contagem > div > div {
+    min-width: 72px;
+    padding: 12px 14px;
+  }
+
+  header > div {
+    justify-content: center;
+  }
+}
+
+/* Respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
