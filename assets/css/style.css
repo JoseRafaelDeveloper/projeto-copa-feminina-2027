@@ -828,6 +828,10 @@ footer a:hover {
     font-size: 24px;
   }
 
+  #contagem > div > div > span:last-child {
+    font-size: 11px;
+  }
+
   #lista-selecoes > div {
     grid-template-columns: repeat(2, 1fr);
     gap: 12px;
