@@ -150,8 +150,8 @@ function iniciarPalpites() {
     var itens = '';
     [1, 2, 3].forEach(function (n) {
       var data = ['24/06/2027', '29/06/2027', '04/07/2027'][n - 1];
-      var gb = form.elements['gols_brasil_' + n].value;
-      var ga = form.elements['gols_adversaria_' + n].value;
+      var gb = Number(form.elements['gols_brasil_' + n].value);
+      var ga = Number(form.elements['gols_adversaria_' + n].value);
       var resultado = gb > ga ? 'vitória do Brasil' : gb < ga ? 'derrota do Brasil' : 'empate';
       itens += '<li>' + data + ': Brasil ' + gb + ' x ' + ga + ' A definir (' + resultado + ')</li>';
     });
