@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seleções já classificadas para a Copa do Mundo Feminina 2027, com filtro por confederação e busca por nome.">
+  <title>Seleções — Copa Feminina 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div>
+      <a href="index.html">Copa Feminina 2027</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
+          <li><a href="sedes.html">Sedes</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main id="conteudo">
+
+    <!-- Introdução da página -->
+    <section class="intro-pagina" aria-labelledby="pagina-titulo">
+      <h1 id="pagina-titulo">Seleções classificadas</h1>
+      <p>32 vagas no total. Já são 29 confirmadas; as 3 últimas saem do torneio de repescagem, entre 23 de fevereiro e 6 de março de 2027.</p>
+    </section>
+
+    <!-- Filtros -->
+    <section id="filtros" aria-labelledby="filtros-titulo">
+      <h2 id="filtros-titulo" class="sr-only">Filtrar seleções</h2>
+      <div class="filtros-botoes" role="group" aria-label="Filtrar por confederação">
+          <button type="button" class="btn-filtro" data-filtro="Todas" aria-pressed="true">Todas</button>
+          <button type="button" class="btn-filtro" data-filtro="AFC" aria-pressed="false">AFC</button>
+          <button type="button" class="btn-filtro" data-filtro="CAF" aria-pressed="false">CAF</button>
+          <button type="button" class="btn-filtro" data-filtro="Concacaf" aria-pressed="false">Concacaf</button>
+          <button type="button" class="btn-filtro" data-filtro="Conmebol" aria-pressed="false">Conmebol</button>
+          <button type="button" class="btn-filtro" data-filtro="OFC" aria-pressed="false">OFC</button>
+          <button type="button" class="btn-filtro" data-filtro="UEFA" aria-pressed="false">UEFA</button>
+      </div>
+      <form role="search" action="selecoes.html" method="get">
+        <label for="busca">Buscar seleção</label>
+        <input type="search" id="busca" name="busca" placeholder="Digite um nome" autocomplete="off">
+      </form>
+    </section>
+
+    <!-- Lista de seleções -->
+    <section id="lista-selecoes" aria-labelledby="lista-titulo">
+      <h2 id="lista-titulo" class="sr-only">Lista de seleções</h2>
+      <p id="resultado-busca" aria-live="polite">Exibindo 29 de 29 seleções.</p>
+      <div>
+        <article data-confederacao="UEFA" data-nome="alemanha">
+          <span class="selecao-codigo" aria-hidden="true">GER</span>
+          <h3>Alemanha</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="CAF" data-nome="argélia">
+          <span class="selecao-codigo" aria-hidden="true">ALG</span>
+          <h3>Argélia</h3>
+          <p>CAF</p>
+        </article>
+        <article data-confederacao="Conmebol" data-nome="argentina">
+          <span class="selecao-codigo" aria-hidden="true">ARG</span>
+          <h3>Argentina</h3>
+          <p>Conmebol</p>
+        </article>
+        <article data-confederacao="AFC" data-nome="austrália">
+          <span class="selecao-codigo" aria-hidden="true">AUS</span>
+          <h3>Austrália</h3>
+          <p>AFC</p>
+        </article>
+        <article data-confederacao="Conmebol" data-nome="brasil">
+          <span class="selecao-codigo" aria-hidden="true">BRA</span>
+          <h3>Brasil</h3>
+          <p>Conmebol · País-sede</p>
+        </article>
+        <article data-confederacao="CAF" data-nome="camarões">
+          <span class="selecao-codigo" aria-hidden="true">CMR</span>
+          <h3>Camarões</h3>
+          <p>CAF</p>
+        </article>
+        <article data-confederacao="Concacaf" data-nome="canadá">
+          <span class="selecao-codigo" aria-hidden="true">CAN</span>
+          <h3>Canadá</h3>
+          <p>Concacaf</p>
+        </article>
+        <article data-confederacao="AFC" data-nome="china">
+          <span class="selecao-codigo" aria-hidden="true">CHN</span>
+          <h3>China</h3>
+          <p>AFC</p>
+        </article>
+        <article data-confederacao="Conmebol" data-nome="colômbia">
+          <span class="selecao-codigo" aria-hidden="true">COL</span>
+          <h3>Colômbia</h3>
+          <p>Conmebol</p>
+        </article>
+        <article data-confederacao="AFC" data-nome="coreia do norte">
+          <span class="selecao-codigo" aria-hidden="true">PRK</span>
+          <h3>Coreia do Norte</h3>
+          <p>AFC</p>
+        </article>
+        <article data-confederacao="AFC" data-nome="coreia do sul">
+          <span class="selecao-codigo" aria-hidden="true">KOR</span>
+          <h3>Coreia do Sul</h3>
+          <p>AFC</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="dinamarca">
+          <span class="selecao-codigo" aria-hidden="true">DEN</span>
+          <h3>Dinamarca</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="espanha">
+          <span class="selecao-codigo" aria-hidden="true">ESP</span>
+          <h3>Espanha</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="Concacaf" data-nome="estados unidos">
+          <span class="selecao-codigo" aria-hidden="true">USA</span>
+          <h3>Estados Unidos</h3>
+          <p>Concacaf</p>
+        </article>
+        <article data-confederacao="AFC" data-nome="filipinas">
+          <span class="selecao-codigo" aria-hidden="true">PHI</span>
+          <h3>Filipinas</h3>
+          <p>AFC</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="frança">
+          <span class="selecao-codigo" aria-hidden="true">FRA</span>
+          <h3>França</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="holanda">
+          <span class="selecao-codigo" aria-hidden="true">NED</span>
+          <h3>Holanda</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="inglaterra">
+          <span class="selecao-codigo" aria-hidden="true">ENG</span>
+          <h3>Inglaterra</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="irlanda">
+          <span class="selecao-codigo" aria-hidden="true">IRL</span>
+          <h3>Irlanda</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="islândia">
+          <span class="selecao-codigo" aria-hidden="true">ISL</span>
+          <h3>Islândia</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="itália">
+          <span class="selecao-codigo" aria-hidden="true">ITA</span>
+          <h3>Itália</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="Concacaf" data-nome="jamaica">
+          <span class="selecao-codigo" aria-hidden="true">JAM</span>
+          <h3>Jamaica</h3>
+          <p>Concacaf</p>
+        </article>
+        <article data-confederacao="AFC" data-nome="japão">
+          <span class="selecao-codigo" aria-hidden="true">JPN</span>
+          <h3>Japão</h3>
+          <p>AFC</p>
+        </article>
+        <article data-confederacao="CAF" data-nome="malawi">
+          <span class="selecao-codigo" aria-hidden="true">MWI</span>
+          <h3>Malawi</h3>
+          <p>CAF</p>
+        </article>
+        <article data-confederacao="CAF" data-nome="marrocos">
+          <span class="selecao-codigo" aria-hidden="true">MAR</span>
+          <h3>Marrocos</h3>
+          <p>CAF</p>
+        </article>
+        <article data-confederacao="Concacaf" data-nome="méxico">
+          <span class="selecao-codigo" aria-hidden="true">MEX</span>
+          <h3>México</h3>
+          <p>Concacaf</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="noruega">
+          <span class="selecao-codigo" aria-hidden="true">NOR</span>
+          <h3>Noruega</h3>
+          <p>UEFA</p>
+        </article>
+        <article data-confederacao="OFC" data-nome="nova zelândia">
+          <span class="selecao-codigo" aria-hidden="true">NZL</span>
+          <h3>Nova Zelândia</h3>
+          <p>OFC</p>
+        </article>
+        <article data-confederacao="UEFA" data-nome="suécia">
+          <span class="selecao-codigo" aria-hidden="true">SWE</span>
+          <h3>Suécia</h3>
+          <p>UEFA</p>
+        </article>
+      </div>
+      <p id="sem-resultado" hidden>Nenhuma seleção encontrada. Tente outro nome ou outra confederação.</p>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>
+      Projeto educacional e não oficial, sem ligação com a FIFA ou a CBF.
+      Fontes dos dados:
+      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>,
+      <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
+    </p>
+  </footer>
+
+</body>
+</html>
