@@ -1,0 +1,96 @@
+/* ==========================================================
+   Copa Feminina 2027 — identidade visual autoral
+   Fontes: Sora (títulos) e Inter (texto)
+   Paleta: verde-bandeira, amarelo-ouro e azul-noite
+   Para voltar ao wireframe em preto e branco, basta trocar
+   as variáveis do :root abaixo.
+   ========================================================== */
+
+/* ---------- Variáveis ---------- */
+:root {
+  /* cores */
+  --cor-primaria: #0a6b3d;
+  --cor-primaria-escura: #064d2b;
+  --cor-destaque: #ffd23f;
+  --cor-tinta: #0d1b2a;
+  --cor-texto-suave: #3f4b5a;
+  --cor-borda: #c9d3cc;
+  --cor-fundo: #ffffff;
+  --cor-fundo-suave: #eef6f0;
+  --cor-erro: #b3261e;
+  --cor-sucesso: #0a6b3d;
+
+  /* tipografia */
+  --fonte-texto: 'Inter', system-ui, sans-serif;
+  --fonte-titulo: 'Sora', 'Inter', system-ui, sans-serif;
+
+  /* medidas */
+  --largura-max: 1200px;
+  --raio: 12px;
+  --raio-botao: 8px;
+  --espaco: 24px;
+  --transicao: 0.2s ease;
+}
+
+/* ---------- Reset ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  color: var(--cor-tinta);
+  background: var(--cor-fundo);
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Acessibilidade: texto só para leitores de tela */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Acessibilidade: link para pular o menu (aparece ao usar Tab) */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 10;
+  padding: 10px 16px;
+  background: var(--cor-destaque);
+  color: var(--cor-tinta);
+  font-weight: 700;
+  border-radius: 0 0 var(--raio-botao) var(--raio-botao);
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Foco visível em tudo que é clicável */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--cor-tinta);
+}
