@@ -174,3 +174,16 @@ function iniciarPalpites() {
 }
 
 iniciarPalpites();
+
+/* ---------- Fotos dos estádios (sedes.html) ---------- */
+// Se a foto de uma sede ainda não existe na pasta, remove a imagem quebrada
+// e deixa o bloco colorido com a sigla do estado.
+function iniciarFotosEstadios() {
+  document.querySelectorAll('.cartao-imagem img').forEach(function (img) {
+    function remover() { img.remove(); }
+    img.addEventListener('error', remover);
+    if (img.complete && img.naturalWidth === 0) remover();
+  });
+}
+
+iniciarFotosEstadios();
