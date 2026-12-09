@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Datas e estádios dos jogos do Brasil na fase de grupos da Copa do Mundo Feminina 2027, e um formulário para dar o seu palpite.">
+  <title>Jogos do Brasil — Copa Feminina 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div>
+      <a href="index.html">Copa Feminina 2027</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="selecoes.html">Seleções</a></li>
+          <li><a href="sedes.html">Sedes</a></li>
+          <li><a href="jogos.html" aria-current="page">Jogos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main id="conteudo">
+
+    <!-- Introdução da página -->
+    <section class="intro-pagina" aria-labelledby="pagina-titulo">
+      <h1 id="pagina-titulo">Jogos do Brasil</h1>
+      <p>Fase de grupos. Como país-sede, o Brasil é cabeça de chave do Grupo A. As adversárias saem no sorteio de 11 de dezembro de 2026 e os horários serão divulgados depois.</p>
+    </section>
+
+    <!-- Jogos da fase de grupos -->
+    <section id="jogos-brasil" aria-labelledby="jogos-titulo">
+      <h2 id="jogos-titulo">Fase de grupos</h2>
+      <div>
+        <article>
+          <time datetime="2027-06-24"><span class="jogo-dia">24</span> <span class="jogo-mes">Jun</span></time>
+          <div>
+            <h3>Brasil x A definir</h3>
+            <p>Quinta-feira · Rio de Janeiro · Maracanã</p>
+          </div>
+        </article>
+        <article>
+          <time datetime="2027-06-29"><span class="jogo-dia">29</span> <span class="jogo-mes">Jun</span></time>
+          <div>
+            <h3>Brasil x A definir</h3>
+            <p>Terça-feira · São Paulo · Neo Química Arena</p>
+          </div>
+        </article>
+        <article>
+          <time datetime="2027-07-04"><span class="jogo-dia">04</span> <span class="jogo-mes">Jul</span></time>
+          <div>
+            <h3>Brasil x A definir</h3>
+            <p>Domingo · Brasília · Mané Garrincha</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Palpites -->
+    <section id="palpites" aria-labelledby="palpites-titulo">
+      <h2 id="palpites-titulo">Dê o seu palpite</h2>
+      <p>Diga como você acha que serão os placares. Os campos marcados com * são obrigatórios.</p>
+
+      <form action="jogos.html" method="get" id="form-palpites" novalidate>
+        <div class="campo">
+          <label for="nome">Nome *</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <fieldset>
+          <legend>Brasil x A definir · 24/06/2027</legend>
+          <div class="campo">
+            <label for="gols-brasil-1">Gols do Brasil</label>
+            <input type="number" id="gols-brasil-1" name="gols_brasil_1" min="0" max="30" inputmode="numeric" required>
+          </div>
+          <div class="campo">
+            <label for="gols-adversaria-1">Gols da adversária</label>
+            <input type="number" id="gols-adversaria-1" name="gols_adversaria_1" min="0" max="30" inputmode="numeric" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Brasil x A definir · 29/06/2027</legend>
+          <div class="campo">
+            <label for="gols-brasil-2">Gols do Brasil</label>
+            <input type="number" id="gols-brasil-2" name="gols_brasil_2" min="0" max="30" inputmode="numeric" required>
+          </div>
+          <div class="campo">
+            <label for="gols-adversaria-2">Gols da adversária</label>
+            <input type="number" id="gols-adversaria-2" name="gols_adversaria_2" min="0" max="30" inputmode="numeric" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Brasil x A definir · 04/07/2027</legend>
+          <div class="campo">
+            <label for="gols-brasil-3">Gols do Brasil</label>
+            <input type="number" id="gols-brasil-3" name="gols_brasil_3" min="0" max="30" inputmode="numeric" required>
+          </div>
+          <div class="campo">
+            <label for="gols-adversaria-3">Gols da adversária</label>
+            <input type="number" id="gols-adversaria-3" name="gols_adversaria_3" min="0" max="30" inputmode="numeric" required>
+          </div>
+        </fieldset>
+
+        <p id="erro-form" class="mensagem mensagem-erro" role="alert" hidden></p>
+        <button type="submit" class="btn-primary">Enviar palpites</button>
+      </form>
+
+      <div id="resumo-palpite" class="mensagem mensagem-sucesso" role="status" hidden></div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>
+      Projeto educacional e não oficial, sem ligação com a FIFA ou a CBF.
+      Fontes dos dados:
+      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>,
+      <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
+    </p>
+  </footer>
+
+</body>
+</html>
