@@ -4,8 +4,8 @@ Site informativo e **não oficial** sobre a Copa do Mundo Feminina 2027, que aco
 
 ## Identificação
 
-- **Estudante:** _(escreva aqui o seu nome completo)_ · GitHub: [JoseRafaelDeveloper](https://github.com/JoseRafaelDeveloper)
-- **Instituição / UC:** Senac · Desenvolvimento Web
+- **Estudante:** _José Rafael_ · GitHub: [JoseRafaelDeveloper](https://github.com/JoseRafaelDeveloper)
+- **Instituição / UC:9 Senac · Desenvolvimento Web
 - **Referência:** [lidymonteiro/tutorial-site-copa-feminina](https://github.com/lidymonteiro/tutorial-site-copa-feminina)
 
 ## Páginas
@@ -51,8 +51,6 @@ Cada cartão de `sedes.html` procura a foto em `assets/img/estadios/` com o nome
 
 `rio-de-janeiro.jpg`, `sao-paulo.jpg`, `brasilia.jpg`, `porto-alegre.jpg`, `recife.jpg`, `salvador.jpg`, `belo-horizonte.jpg`, `fortaleza.jpg`
 
-Use fotos com licença livre (por exemplo, do Wikimedia Commons) e anote o autor e a licença na seção de fontes abaixo.
-
 ## Como abrir
 
 Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code.
@@ -64,5 +62,3 @@ Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code.
 - Fontes tipográficas: [Google Fonts](https://fonts.google.com) (Inter e Sora).
 - Bandeiras: pacote [flag-icons](https://github.com/lipis/flag-icons), licença MIT.
 - Foto da Arena de Pernambuco: arquivo fornecido pelo estudante, otimizado para a web. **Preencher aqui o autor e a origem da foto.**
-
-Projeto educacional, sem ligação com a FIFA ou a CBF.
